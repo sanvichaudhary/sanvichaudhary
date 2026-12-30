@@ -1,19 +1,89 @@
+<div align="center">
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/https://bsky.app/profile/ad-astra26.bsky.social) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanvi-chaudhary-769050383/)[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sanvichaudhary804@gmail.com) 
+<h1>Sanvi Chaudhary</h1>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=sanvichaudhary&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=sanvichaudhary&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=sanvichaudhary&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p><strong>Aspiring Forward Deployed Engineer</strong> &nbsp;·&nbsp; Software Engineering × Applied AI</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=sanvichaudhary&theme=dark&no-frame=false&no-bg=false&margin-w=4)
+<p><em>Turning ambiguous, real-world problems into deployed, reliable systems people actually use.</em></p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p>
+  <a href="https://www.linkedin.com/in/sanvi-chaudhary-769050383/"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="14" height="14" alt="" /> LinkedIn</a>
+  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+  <a href="https://bsky.app/profile/ad-astra26.bsky.social"><img src="https://cdn.simpleicons.org/bluesky/0285FF" width="14" height="14" alt="" /> Bluesky</a>
+  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+  <a href="https://celo-48d2d.web.app"><img src="https://cdn.simpleicons.org/firebase/FFCA28" width="14" height="14" alt="" /> Bloom App</a>
+</p>
 
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --> 
+---
+
+### Focus
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Forward Deployed</strong><br/>
+      <sub>Scoping real problems fast, building end-to-end, and iterating closely with users.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Software × AI</strong><br/>
+      <sub>Exploring where dependable architecture, cloud platforms, and applied AI meet.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Production Rigor</strong><br/>
+      <sub>Treating auth, security rules, edge cases, and offline UX as core engineering work.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Featured Project
+
+<table>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://celo-48d2d.web.app">
+        <img src="https://raw.githubusercontent.com/sanvichaudhary/Bloom-Planner-App/main/icon-192.png" width="160" height="160" alt="Bloom App Icon" />
+      </a>
+      <br/>
+      <sub><strong>Bloom · PWA</strong></sub>
+    </td>
+    <td valign="middle">
+      <h4><a href="https://github.com/sanvichaudhary/Bloom-Planner-App">Bloom — Personal Planner &amp; Goal Tracker</a></h4>
+      <p>
+        Local-first Progressive Web App installable on Windows, Android, and iOS — built with
+        vanilla HTML, CSS, ES-module JavaScript, and Firebase (zero frameworks or build step).
+      </p>
+      <ul>
+        <li><strong>Product:</strong> daily priorities, habit streaks, day &amp; week planner, 6-month roadmap, 7-day analytics &amp; life-balance wheel, library, Quick Tour, and in-app feedback.</li>
+        <li><strong>Partner mode (optional):</strong> solo/guest-first; opt-in verified-email pairing with live status, side-by-side comparison, comments, and per-user reactions.</li>
+        <li><strong>Engineering:</strong> default-deny Firestore rules, <code>email_verified</code> gating, deterministic IDs, atomic <code>writeBatch()</code>, <code>Map.diff()</code> reaction isolation, and offline Service Worker caching.</li>
+      </ul>
+      <p>
+        <a href="https://celo-48d2d.web.app"><img src="https://cdn.simpleicons.org/googlechrome/8AB4F8" width="13" height="13" alt="" /> <strong>Live Application</strong></a>
+        &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+        <a href="https://github.com/sanvichaudhary/Bloom-Planner-App"><img src="https://cdn.simpleicons.org/github/8B949E" width="13" height="13" alt="" /> <strong>Source Code</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `C` `C++` `Python` `JavaScript` `HTML5` `CSS3` |
+| **AI & ML** | <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="13" height="13" alt="" /> `Hugging Face` |
+| **Web & Backend** | `React` `React Query` `Node.js` `PWA / Service Workers` |
+| **Data & Cloud** | `Firebase Auth` `Cloud Firestore` `Firebase Hosting` `MySQL` `MongoDB` `AWS` `Google Cloud` `Azure` |
+| **Tools & Design** | `Git` `GitHub` `Framer` `Canva` `Adobe` |
+
+---
+
+<p align="center">
+  <sub>Open to collaborations and conversations around software engineering, applied AI, and building real products.</sub>
+</p>
